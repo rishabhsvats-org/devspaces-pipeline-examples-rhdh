@@ -14,5 +14,5 @@ spec:
     targetPort: 8080
     name: http
   selector:
-    app: devspaces-pipeline-examples-rhdh
+    backstage-name: devspaces-pipeline-examples-rhdh
   type: ClusterIP

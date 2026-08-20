@@ -1,0 +1,39 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: devspaces-pipeline-examples-rhdh
+  description: A Go application with CI/CD pipeline using Tekton and ArgoCD
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    argocd/app-selector: 'backstage-name=devspaces-pipeline-examples-rhdh'
+    backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh
+    backstage.io/kubernetes-namespace: pipeline-test
+    backstage.io/kubernetes-label-selector: 'backstage-name=devspaces-pipeline-examples-rhdh'
+    janus-idp.io/tekton : devspaces-pipeline-examples-rhdh
+    backstage.io/source-location: url:https://github.com/rishabhsvats-org/devspaces-pipeline-examples-rhdh
+    quay.io/repository-slug: rhn_support_rissingh/simple-go
+  tags:
+    - golang
+    - tekton
+    - argocd
+    - gitops
+    - devspaces
+    - pipeline
+  links:
+    - url: https://github.com/rishabhsvats-org/devspaces-pipeline-examples-rhdh
+      title: Source Repository
+      icon: github
+    - url: https://openshift-gitops-server-openshift-gitops.apps.rosa.qvg9v-ek3k5-t95.3ma3.p3.openshiftapps.com/applications/devspaces-pipeline-examples-rhdh
+      title: ArgoCD Application
+      icon: argocd
+    - url: https://console-openshift-console.apps.rosa.qvg9v-ek3k5-t95.3ma3.p3.openshiftapps.com/dev-pipelines/ns/pipeline-test
+      title: Tekton Pipelines
+      icon: tekton
+    - url: https://devspaces.apps.rosa.qvg9v-ek3k5-t95.3ma3.p3.openshiftapps.com/#https://github.com/rishabhsvats-org/devspaces-pipeline-examples-rhdh
+      title: Open in Dev Spaces
+      icon: devspaces
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/rishabhsvats
+  system: system:default/test

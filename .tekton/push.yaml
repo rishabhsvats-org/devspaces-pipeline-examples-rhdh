@@ -7,7 +7,7 @@ metadata:
     pipelinesascode.tekton.dev/max-keep-runs: "5"
     pipelinesascode.tekton.dev/on-path-change-ignore: "[manifests/***, .tekton/***]"
   labels:
-    app: devspaces-pipeline-examples-rhdh
+    backstage-name: devspaces-pipeline-examples-rhdh
   name: devspaces-pipeline-examples-rhdh
 spec:
   serviceAccountName: pipeline-sa

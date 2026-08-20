@@ -20,7 +20,7 @@ spec:
         backstage.io/kubernetes-id: devspaces-pipeline-examples-rhdh
     spec:
       containers:
-      - image: quay.io/rhn_support_rissingh/simple-go:latest
+      - image: quay.io/rhn_support_rissingh/simple-go:4dd43a93392cb45ba52c877905d167ea2992faa4
         name: devspaces-pipeline-examples-rhdh
         ports:
         - containerPort: 8080
